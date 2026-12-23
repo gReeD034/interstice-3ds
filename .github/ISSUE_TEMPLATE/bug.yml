@@ -12,7 +12,7 @@ body:
     id: console
     attributes:
       label: Console
-      options: [New 3DS XL, New 3DS, Old 3DS / 2DS (untested), Emulator]
+      options: [New 3DS XL, New 3DS, Old 3DS / 2DS, Emulator]
     validations:
       required: true
   - type: textarea
